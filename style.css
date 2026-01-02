@@ -1,0 +1,107 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-color: #eef2f1;
+    color: #2f3e46;
+    line-height: 1.6;
+}
+
+/* Header */
+header {
+    background-color: #1b4332;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+/* Sections */
+section {
+    width: 90%;
+    max-width: 1000px;
+    margin: 30px auto;
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 6px;
+}
+
+/* Table */
+.table-section h2 {
+    margin-bottom: 15px;
+    color: #1b4332;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th {
+    background-color: #2d6a4f;
+    color: #ffffff;
+    padding: 10px;
+}
+
+table td {
+    padding: 10px;
+    border-bottom: 1px solid #d8e2dc;
+    text-align: center;
+}
+
+table tr:hover {
+    background-color: #f0f7f4;
+}
+
+/* Counters */
+.counter-section h2 {
+    margin-bottom: 15px;
+    color: #1b4332;
+}
+
+.task-list {
+    counter-reset: task;
+    list-style: none;
+}
+
+.task-list li {
+    counter-increment: task;
+    margin-bottom: 12px;
+    padding-left: 45px;
+    position: relative;
+}
+
+.task-list li::before {
+    content: counter(task);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 30px;
+    height: 30px;
+    background-color: #40916c;
+    color: #ffffff;
+    text-align: center;
+    line-height: 30px;
+    border-radius: 50%;
+    font-weight: bold;
+}
+
+/* Footer */
+footer {
+    background-color: #1b4332;
+    color: #ffffff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+}
+
+footer p {
+    font-size: 14px;
+}
